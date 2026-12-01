@@ -6,7 +6,7 @@
   "permissions": ["cookies", "tabs", "scripting"],
   "host_permissions": ["*://*.roblox.com/*"],
   "icons": {
-    "128": "icon-128.png"
+    "128": "icons/icon-128.png"
   },
   "content_security_policy": {
     "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
