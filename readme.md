@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # 🚀 Uncapped Friend Requests Fixed Version (Roblox)
-=======
-# 🚀 Uncapped Friend Requests Improved (Roblox)
->>>>>>> bce452a (test)
 A modified browser extension designed to fix specific issues with Roblox friend request limits. This project is a refactored version of the [original source code](https://github.com/andreyondemand/uncapped-friend-requests-roblox). with less than MB of size
 
 ## 🛡️ Privacy & Data
@@ -10,10 +6,6 @@ Your privacy is important. This extension:
 * **Does not** collect any personal or non-personal data.
 * **Does not** transmit information to external servers.
 * Operates entirely within your local browser environment.
-<<<<<<< HEAD
-=======
-
->>>>>>> bce452a (test)
 ---
 
 ## 🛠️ Development Setup
