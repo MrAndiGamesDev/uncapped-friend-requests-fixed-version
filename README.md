@@ -19,3 +19,12 @@ First, clone this repository to your local machine:
 git clone https://github.com/MrAndiGamesDev/uncapped-friend-requests-fixed-version.git
 cd uncapped-friend-requests-fixed-version
 ```
+
+### 2. Install packages
+Second, Install these required packages to your local machine:
+```sh
+cargo install wasm-pack
+cargo new extension --lib
+cargo add wasm-bindgen
+wasm-pack build --target web
+```
