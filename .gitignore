@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 node_modules/
 dist/
 .env
 .DS_Store
 npm-debug.log*
+=======
+/target
+>>>>>>> 42a2a77 (rewrote the extension in rust)
