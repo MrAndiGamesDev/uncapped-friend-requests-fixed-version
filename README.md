@@ -5,8 +5,7 @@ A modified browser extension designed to fix specific issues with Roblox friend 
 Your privacy is important. This extension:
 * **Does not** collect any personal or non-personal data.
 * **Does not** transmit information to external servers.
-* Operates entirely within your local browser environment.
----
+* **Does** Operate entirely within your local browser environment.
 
 ## 🛠️ Development Setup
 
@@ -20,7 +19,7 @@ git clone https://github.com/MrAndiGamesDev/uncapped-friend-requests-fixed-versi
 cd uncapped-friend-requests-fixed-version
 ```
 
-### 2. Install packages
+### 2. Install these packages
 Second, Install these required packages to your local machine:
 ```sh
 cargo install wasm-pack
