@@ -250,7 +250,6 @@ class EventListeners {
                   }
 
                   const isDark = document.body.classList.contains('dark-theme') || document.documentElement.classList.contains('dark-theme');
-
                   const modalContainer = document.createElement('div');
                   const shadow = modalContainer.attachShadow({ mode: 'open' });
 
